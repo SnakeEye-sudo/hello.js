@@ -54,7 +54,8 @@
 			del: {
 				'me/like': 'media/@{id}/likes'
 			},
-
+			
+			logout: {method: 'POST', path: 'https://www.instagram.com/accounts/logout/'},
 			wrap: {
 				me: function(o) {
 
